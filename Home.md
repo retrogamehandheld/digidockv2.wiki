@@ -19,15 +19,19 @@ Yeah, it's kind of a neat thing, so neat in fact that they patented it. The sing
 Yeah, that's the beauty of it. Those are whatever you choose to put in it. 
 
 ## So what can I put in it?
-Well, there are three defaults available when ordering, a Core M3 running Windows, an Android core, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device.
+Well, there are three defaults available when ordering, including serval Intel compute sticks, an AndroidTV stick, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device.
 
 ## Isn't this expensive?
 Depends on how you look at it. You could purchase a cheap core with it and get a lower level of performance, and then pay for a new upgraded core later, rather than just buying a new handheld every year or two. Also, if you already have an SBC or compute stick that will work in the device, you ONLY need the DigiDock itself to turn your gadget into a handheld gaming device. On the other hand, if you're saying it's more expensive than a JZ4770 or RK3326 based handheld, well, yes, it is. 
 
-## RGH Tested cores: 
-* Core M3 - Windows
-* ??????  - Android
-* Raspberry Pi 4b
-* Intel Core M5 compute stick
+## Included core options: 
+* Intel Core M3 - Windows
+* Intel Celeron N4100 - Windows/Linux
+* Atom 8350 - Windows
+* X96S  - Android 9
+* Raspberry Pi 4b+ - LAAKA/Raspbian
+
+# 3rd party cores (tested):
+* Intel Core M5 compute stick - Windows
 
 
