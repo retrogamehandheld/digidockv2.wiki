@@ -31,7 +31,7 @@ Depends on how you look at it. You could purchase a cheap core with it and get a
 * X96S  - Android 9
 * Raspberry Pi 4b+ - LAAKA/Raspbian
 
-# 3rd party cores (tested):
+## 3rd party cores (tested):
 * Intel Core M5 compute stick - Windows
 
 
