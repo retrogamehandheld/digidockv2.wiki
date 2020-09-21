@@ -1,10 +1,28 @@
 # DigiDock v2
 
 ## What is it?
-The DigiDock, as the name implies, is not a handheld game machine itself, but a docking station you can use to build your own. It consists of a chassis containing the battery, controls, and touchscreen, and internal connections for whatever SBC or stick you want to add on for processing, RAM, and storage. 
+The DigiDock, as the name implies, is not a handheld game machine itself, but a docking station you can use to build your own. It consists of a chassis containing the battery, controls, and touchscreen, and internal connections for whatever SBC or stick you want to add on for processing, RAM, and storage.
+
+## What are the specs?
+5.5 inch 1080p touchscreen
+Stereo speakers
+Volume wheel with click-to-mute
+dual clickable analog sticks (L3/R3)
+ABXY/L1-2/R1-2/Start/Select/Home
+D-input and X-input
+10,000 mAh battery with QC3.0 input and output support
+
+## It looks like it only has one set of shoulder buttons???
+Yeah, it's kind of a neat thing, so neat in fact that they patented it. The single shoulder buttons have two ways of being pressed: in from the side, and in from the top, so you can have a 1 press and a 2 press, and actually be able to hold both fairly easily. 
+
+## You forgot CPU/RAM/Storage?
+Yeah, that's the beauty of it. Those are whatever you choose to put in it. 
 
 ## So what can I put in it?
 Well, there are three defaults available when ordering, a Core M3 running Windows, an Android core, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device.
+
+## Isn't this expensive?
+Depends on how you look at it. You could purchase a cheap core with it and get a lower level of performance, and then pay for a new upgraded core later, rather than just buying a new handheld every year or two. Also, if you already have an SBC or compute stick that will work in the device, you ONLY need the DigiDock itself to turn your gadget into a handheld gaming device. On the other hand, if you're saying it's more expensive than a JZ4770 or RK3326 based handheld, well, yes, it is. 
 
 ## RGH Tested cores: 
 * Core M3 - Windows
