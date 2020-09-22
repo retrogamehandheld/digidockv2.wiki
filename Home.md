@@ -3,6 +3,9 @@
 ## What is it?
 The DigiDock, as the name implies, is not a handheld game machine itself, but a docking station you can use to build your own. It consists of a chassis containing the battery, controls, and touchscreen, and internal connections for whatever SBC or stick you want to add on for processing, RAM, and storage.
 
+## Where can I order?
+From [My Retro Game Case](https://www.myretrogamecase.com/products/n-digi-dock-raspberry-docking-station)
+
 ## What are the specs?
 5.5 inch 1080p touchscreen
 Stereo speakers
