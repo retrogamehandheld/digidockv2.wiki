@@ -7,13 +7,13 @@ The DigiDock, as the name implies, is not a handheld game machine itself, but a 
 From [My Retro Game Case](https://www.myretrogamecase.com/products/n-digi-dock-raspberry-docking-station)
 
 ## What are the specs?
-5.5 inch 1080p touchscreen
-Stereo speakers
-Volume wheel with click-to-mute
-dual clickable analog sticks (L3/R3)
-ABXY/L1-2/R1-2/Start/Select/Home
-D-input and X-input
-10,000 mAh battery with QC3.0 input and output support
+* 5.5 inch 1080p touchscreen
+* Stereo speakers
+* Volume wheel with click-to-mute
+* Dual clickable analog sticks (L3/R3)
+* ABXY/L1-2/R1-2/Start/Select/Home
+* D-input and X-input
+* 10,000 mAh battery with QC3.0 input and output support
 
 ## It looks like it only has one set of shoulder buttons???
 Yeah, it's kind of a neat thing, so neat in fact that they patented it. The single shoulder buttons have two ways of being pressed: in from the side, and in from the top, so you can have a 1 press and a 2 press, and actually be able to hold both fairly easily. 
