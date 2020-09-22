@@ -29,12 +29,12 @@ Well, there are several defaults available when ordering, including serval Intel
 
 ### Included core options: 
 * [Intel Core M3 stick](https://ark.intel.com/content/www/us/en/ark/products/91981/intel-compute-stick-stk2m364cc.html) - Windows
-* [Intel Celeron N4100 stick] - Windows/Linux
-* [Intel Atom 8350 stick] - Windows
-* [X96S Android stick]  - Android 9
-* Raspberry Pi 4b+ - LAAKA/Raspbian
+* [Celeron N4100 stick](https://azulletech.com/product/access3/) - Windows/Linux
+* [Atom 8350 stick](https://www.amazon.com/Fanless-Intel-Computer-Windows-Bluetooth/dp/B07RS2HYY2/) - Windows
+* [X96S Android stick](https://www.amazon.com/acemax-X96S-Android-Amlogic-Bluetooth/dp/B07FRCWF69)  - Android 9
+* [Raspberry Pi 4b+](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) - LAAKA/Raspbian
 
 ## Alternate core options:
-* [Intel Core M5 compute stick](https://ark.intel.com/content/www/us/en/ark/products/91979/intel-compute-stick-stk2mv64cc.html) - Windows
-** This is a discontinued item but has the same physical specs as the Core M3 stick above, and there's no reason why it shouldn't work. 
+* [Intel Core M5 compute stick](https://ark.intel.com/content/www/us/en/ark/products/91979/intel-compute-stick-stk2mv64cc.html) - Windows<br>
+  * This is a discontinued item but has the same physical specs as the Core M3 stick above, and there's no reason why it shouldn't work. 
 
