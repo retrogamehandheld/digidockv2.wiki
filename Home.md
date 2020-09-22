@@ -29,14 +29,14 @@ Yeah, that's the beauty of it. Those are whatever you choose to put in it.
 Depends on how you look at it. You could purchase a cheap core with it and get a lower level of performance, and then pay for a new upgraded core later, rather than just buying a new handheld every year or two. Also, if you already have an SBC or compute stick that will work in the device, you ONLY need the DigiDock itself to turn your gadget into a handheld gaming device. On the other hand, if you're saying it's more expensive than a JZ4770 or RK3326 based handheld, well, yes, it is. 
 
 ## So what can I put in it?
-Well, there are several defaults available when ordering, including serval Intel compute sticks, an AndroidTV stick, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device. Essentially pretty much any compute-stick style computer should fit, as well as many common SBCs. 
+Well, there are several defaults available when ordering, including several Intel-based compute sticks, an Android stick, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device. Essentially pretty much any compute-stick style computer should fit, as well as many common SBCs. 
 
 ### Included core options: 
-* [Intel Core M3 stick](https://ark.intel.com/content/www/us/en/ark/products/91981/intel-compute-stick-stk2m364cc.html) - Windows
-* [Celeron N4100 stick](https://azulletech.com/product/access3/) - Windows/Linux
-* [Atom 8350 stick](https://www.amazon.com/Fanless-Intel-Computer-Windows-Bluetooth/dp/B07RS2HYY2/) - Windows
+* [Intel Core M3 stick](https://ark.intel.com/content/www/us/en/ark/products/91981/intel-compute-stick-stk2m364cc.html) - Windows-x64
+* [Celeron N4100 stick](https://azulletech.com/product/access3/) - Windows/Linux-x64
+* [Atom 8350 stick](https://www.amazon.com/Fanless-Intel-Computer-Windows-Bluetooth/dp/B07RS2HYY2/) - Windows x64
 * [X96S Android stick](https://www.amazon.com/acemax-X96S-Android-Amlogic-Bluetooth/dp/B07FRCWF69)  - Android 9
-* [Raspberry Pi 4b+](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) - LAAKA/Raspbian
+* [Raspberry Pi 4b+](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) - Linux-aarch64
 
 ## Alternate core options:
 * [Intel Core M5 compute stick](https://ark.intel.com/content/www/us/en/ark/products/91979/intel-compute-stick-stk2mv64cc.html) - Windows<br>
