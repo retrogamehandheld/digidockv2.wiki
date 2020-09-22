@@ -16,25 +16,25 @@ From [My Retro Game Case](https://www.myretrogamecase.com/products/n-digi-dock-r
 * 10,000 mAh battery with QC3.0 input and output support
 
 ## It looks like it only has one set of shoulder buttons???
-Yeah, it's kind of a neat thing, so neat in fact that they patented it. The single shoulder buttons have two ways of being pressed: in from the side, and in from the top, so you can have a 1 press and a 2 press, and actually be able to hold both fairly easily. 
+Yeah, it's kind of a neat thing, so neat in fact that they patented it. The single shoulder buttons have two ways of being pressed: in from the side, and in from the top, so you can have a 1 press and a 2 press, and you can actually be able to hold both fairly easily. 
 
 ## You forgot CPU/RAM/Storage?
 Yeah, that's the beauty of it. Those are whatever you choose to put in it. 
 
-## So what can I put in it?
-Well, there are several defaults available when ordering, including serval Intel compute sticks, an AndroidTV stick, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device. Essentially pretty much any compute-stick style computer should fit, as well as many common SBCs. 
-
 ## Isn't this expensive?
 Depends on how you look at it. You could purchase a cheap core with it and get a lower level of performance, and then pay for a new upgraded core later, rather than just buying a new handheld every year or two. Also, if you already have an SBC or compute stick that will work in the device, you ONLY need the DigiDock itself to turn your gadget into a handheld gaming device. On the other hand, if you're saying it's more expensive than a JZ4770 or RK3326 based handheld, well, yes, it is. 
 
-## Included core options: 
-* Intel Core M3 - Windows
-* Intel Celeron N4100 - Windows/Linux
-* Atom 8350 - Windows
-* X96S  - Android 9
+## So what can I put in it?
+Well, there are several defaults available when ordering, including serval Intel compute sticks, an AndroidTV stick, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device. Essentially pretty much any compute-stick style computer should fit, as well as many common SBCs. 
+
+### Included core options: 
+* [Intel Core M3 stick](https://ark.intel.com/content/www/us/en/ark/products/91981/intel-compute-stick-stk2m364cc.html) - Windows
+* [Intel Celeron N4100 stick] - Windows/Linux
+* [Intel Atom 8350 stick] - Windows
+* [X96S Android stick]  - Android 9
 * Raspberry Pi 4b+ - LAAKA/Raspbian
 
-## 3rd party cores (tested):
-* Intel Core M5 compute stick - Windows
-
+## Alternate core options:
+* [Intel Core M5 compute stick](https://ark.intel.com/content/www/us/en/ark/products/91979/intel-compute-stick-stk2mv64cc.html) - Windows
+** This is a discontinued item but has the same physical specs as the Core M3 stick above, and there's no reason why it shouldn't work. 
 
