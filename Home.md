@@ -39,7 +39,7 @@ Well, there are several defaults available when ordering, including several Inte
 * [Raspberry Pi 4b+](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) - Linux-aarch64
 
 ### Alternate core options:
-* [Intel Core M5 compute stick](https://ark.intel.com/content/www/us/en/ark/products/91979/intel-compute-stick-stk2mv64cc.html) - Windows<br>
+* [Intel Core M5 stick](https://ark.intel.com/content/www/us/en/ark/products/91979/intel-compute-stick-stk2mv64cc.html) - Windows<br>
   * This is a discontinued item but has the same physical specs as the Core M3 stick above, and there's no reason why it shouldn't work. 
 
 ### Wanted for testing:
