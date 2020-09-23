@@ -29,7 +29,7 @@ Yeah, that's the beauty of it. Those are whatever you choose to put in it.
 Depends on how you look at it. You could purchase a cheap core with it and get a lower level of performance, and then pay for a new upgraded core later, rather than just buying a new handheld every year or two. Also, if you already have an SBC or compute stick that will work in the device, you ONLY need the DigiDock itself to turn your gadget into a handheld gaming device. On the other hand, if you're saying it's more expensive than a JZ4770 or RK3326 based handheld, well, yes, it is. 
 
 ## So what can I put in it?
-Well, there are several defaults available when ordering, including several Intel-based compute sticks, an Android stick, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device. Essentially pretty much any compute-stick style computer should fit, as well as many common SBCs. 
+Well, there are several defaults available when ordering, including several Intel-based compute sticks, an Android stick, or a Raspberry Pi 4b+. There are also a number of 3rd party SBCs and HDMI sticks available that will work in the device. Essentially pretty much any compute-stick style computer should fit, as well as many common SBCs. One thing to note is that there's two types of battery, one designed to work with sticks, and one with SBCs. If you want to switch from one to the other you'll need the other battery type. 
 
 ### Included core options: 
 * [Intel Core M3 stick](https://ark.intel.com/content/www/us/en/ark/products/91981/intel-compute-stick-stk2m364cc.html) - Windows-x64
