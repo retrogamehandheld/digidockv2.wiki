@@ -38,7 +38,10 @@ Well, there are several defaults available when ordering, including several Inte
 * [X96S Android stick](https://www.amazon.com/acemax-X96S-Android-Amlogic-Bluetooth/dp/B07FRCWF69)  - Android 9
 * [Raspberry Pi 4b+](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) - Linux-aarch64
 
-## Alternate core options:
+### Alternate core options:
 * [Intel Core M5 compute stick](https://ark.intel.com/content/www/us/en/ark/products/91979/intel-compute-stick-stk2mv64cc.html) - Windows<br>
   * This is a discontinued item but has the same physical specs as the Core M3 stick above, and there's no reason why it shouldn't work. 
 
+### Wanted for testing:
+* [Mele NV41S stick](https://www.amazon.com/NV41S-Fanless-Quad-J4105-Dual-Band-Ethernet/dp/B07W3RZPYF) Intel Celeron J4105 CPU with a RADEON 520 GPU, might be excellent for 3D gaming if it physically fits and heat isn't an issue
+* [PC Stick N4120](https://www.amazon.com/Celeron-Desktop-Computer-Windows-HDMI2-0/dp/B089LN1FC7) Intel Celeron N4120, might be slightly faster than the N4100 default option.
