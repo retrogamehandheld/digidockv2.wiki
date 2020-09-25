@@ -52,3 +52,4 @@ Well, there are several defaults available when ordering, including several Inte
   * Geekbench5 score provided by Geekbench.com for NV41S: Single Core: 447, Multi : 1337, OpenCL: 529
 * [PC Stick N4120](https://www.amazon.com/Celeron-Desktop-Computer-Windows-HDMI2-0/dp/B089LN1FC7) - Intel Celeron N4120, might be slightly faster than the N4100 default option.
 * [ASUS Chromebit](https://www.amazon.com/CHROMEBIT-Stick-Desktop-RockChip-3288-C-LPDDR3L/dp/B0181JTPCU) - ChromeOS stick with support for Android apps, might be interesting to try. 
+* [LattePanda 864s Core m3 SBC](https://www.dfrobot.com/product-1728.html) - Intel Core m3-8100y with 8 GB of RAM and support for NVMe SSDs potentially much better performance than the M3 stick, but we don't know if it will physically fit. 
