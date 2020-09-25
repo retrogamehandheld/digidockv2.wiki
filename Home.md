@@ -38,6 +38,7 @@ Well, there are several defaults available when ordering, including several Inte
 * [Celeron N4100 stick](https://azulletech.com/product/access3/) - Windows/Linux-x64
   * Geekbench5 score provided by Geekbench.com for 6y30: Single Core: 395, Multi : 1031, OpenCL: 607 , Vulkan: 1588
 * [Atom 8350 stick](https://www.amazon.com/Fanless-Intel-Computer-Windows-Bluetooth/dp/B07RS2HYY2/) - Windows x64
+  * Geekbench5 score provided by Geekbench.com for z8350: Single Core: 175, Multi : 551, OpenCL: 576, Vulkan: 980
 * [X96S Android stick](https://www.amazon.com/acemax-X96S-Android-Amlogic-Bluetooth/dp/B07FRCWF69)  - Android 9
 * [Raspberry Pi 4b+](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) - Linux-aarch64
 
