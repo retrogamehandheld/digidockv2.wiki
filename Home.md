@@ -45,6 +45,7 @@ Well, there are several defaults available when ordering, including several Inte
 * [Intel Core M5 stick](https://ark.intel.com/content/www/us/en/ark/products/91979/intel-compute-stick-stk2mv64cc.html) - Windows<br>
   * This is a discontinued item but has the same physical specs as the Core M3 stick above, and there's no reason why it shouldn't work. 
   * Geekbench5 score provided by HYJINX187: Single Core: 661, Multi core: 1267, OpenCL: 3134, Vulkan: 3874
+  * Geekbench5 score provided by pyghast: Single Core: 631, Multi Core: 1303, OpenCL: 3209, Vulkan: 3936
 
 ### Wanted for testing:
 * [Mele NV41S stick](https://www.amazon.com/NV41S-Fanless-Quad-J4105-Dual-Band-Ethernet/dp/B07W3RZPYF) - Intel Celeron J4105 CPU with a RADEON 520 GPU, might be excellent for 3D gaming if it physically fits and heat isn't an issue
